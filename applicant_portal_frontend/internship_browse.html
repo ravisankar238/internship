@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Internships - Applicant Portal</title>
+    <link rel="stylesheet" href="dashboard.css"> <!-- Reuse dashboard styles for consistency -->
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="dashboard.html" class="logo">Internship Matching Portal</a>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profilemanagement.html">Profile</a></li>
+                    <li><a href="internship_browse.html" class="active">Browse Internships</a></li>
+                    <li><a href="details.html">My Applications</a></li>
+                    <li><a href="login.html" class="logout-btn">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="internship-browse-header">
+            <h1>Browse Internships</h1>
+            <p>Find the perfect internship opportunity for you.</p>
+        </section>
+
+        <section class="internship-filters-search">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search by title, company, skills...">
+                <button id="searchButton"><i class="fas fa-search"></i> Search</button>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="locationFilter">Location:</label>
+                    <select id="locationFilter">
+                        <option value="">All Locations</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Pune">Pune</option>
+                        <!-- Add more locations as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sectorFilter">Sector:</label>
+                    <select id="sectorFilter">
+                        <option value="">All Sectors</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Healthcare">Healthcare</option>
+                        <option value="Education">Education</option>
+                        <!-- Add more sectors as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="durationFilter">Duration:</label>
+                    <select id="durationFilter">
+                        <option value="">Any Duration</option>
+                        <option value="1-3">1-3 Months</option>
+                        <option value="3-6">3-6 Months</option>
+                        <option value="6+">6+ Months</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="stipendFilter">Stipend:</label>
+                    <select id="stipendFilter">
+                        <option value="">Any Stipend</option>
+                        <option value="0-5000">₹0 - ₹5,000</option>
+                        <option value="5000-10000">₹5,000 - ₹10,000</option>
+                        <option value="10000-20000">₹10,000 - ₹20,000</option>
+                        <option value="20000+">₹20,000+</option>
+                    </select>
+                </div>
+                <div class="filter-group checkbox-group">
+                    <input type="checkbox" id="matchedOnlyFilter">
+                    <label for="matchedOnlyFilter">Show Matched Only</label>
+                </div>
+                <button id="clearFiltersButton" class="btn-secondary">Clear Filters</button>
+            </div>
+        </section>
+
+        <section class="internship-listings">
+            <h2>Available Internships</h2>
+            <div id="internshipCardsContainer" class="internship-grid">
+                <!-- Internship cards will be dynamically loaded here by JavaScript -->
+                <div class="internship-card">
+                    <h3>Software Development Intern</h3>
+                    <p class="company">Tech Innovators Inc.</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Bangalore</p>
+                    <p class="stipend"><i class="fas fa-rupee-sign"></i> 15,000/month</p>
+                    <p class="duration"><i class="fas fa-calendar-alt"></i> 3 Months</p>
+                    <p class="description">Develop and maintain web applications using modern technologies.</p>
+                    <div class="skills">
+                        <span>JavaScript</span><span>React</span><span>Node.js</span>
+                    </div>
+                    <button class="btn-primary apply-btn" data-internship-id="1">Apply Now</button>
+                    <a href="details.html?id=1" class="view-details-link">View Details</a>
+                </div>
+
+                <div class="internship-card">
+                    <h3>Marketing Intern</h3>
+                    <p class="company">Global Connect Marketing</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Mumbai</p>
+                    <p class="stipend"><i class="fas fa-rupee-sign"></i> 10,000/month</p>
+                    <p class="duration"><i class="fas fa-calendar-alt"></i> 6 Months</p>
+                    <p class="description">Assist in digital marketing campaigns and content creation.</p>
+                    <div class="skills">
+                        <span>Social Media</span><span>Content Creation</span><span>SEO</span>
+                    </div>
+                    <button class="btn-primary apply-btn" data-internship-id="2">Apply Now</button>
+                    <a href="details.html?id=2" class="view-details-link">View Details</a>
+                </div>
+
+                <div class="internship-card matched">
+                    <h3>Data Analyst Intern</h3>
+                    <p class="company">Data Insights Co.</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Hyderabad</p>
+                    <p class="stipend"><i class="fas fa-rupee-sign"></i> 18,000/month</p>
+                    <p class="duration"><i class="fas fa-calendar-alt"></i> 4 Months</p>
+                    <p class="description">Help analyze large datasets to uncover trends and insights.</p>
+                    <div class="skills">
+                        <span>Python</span><span>SQL</span><span>Excel</span><span>Data Visualization</span>
+                    </div>
+                    <button class="btn-primary apply-btn" data-internship-id="3">Apply Now</button>
+                    <a href="details.html?id=3" class="view-details-link">View Details</a>
+                </div>
+
+                <div class="internship-card">
+                    <h3>UI/UX Design Intern</h3>
+                    <p class="company">Creative Solutions Agency</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Delhi</p>
+                    <p class="stipend"><i class="fas fa-rupee-sign"></i> 12,000/month</p>
+                    <p class="duration"><i class="fas fa-calendar-alt"></i> 3 Months</p>
+                    <p class="description">Design user interfaces and user experiences for web and mobile apps.</p>
+                    <div class="skills">
+                        <span>Figma</span><span>Sketch</span><span>Wireframing</span>
+                    </div>
+                    <button class="btn-primary apply-btn" data-internship-id="4">Apply Now</button>
+                    <a href="details.html?id=4" class="view-details-link">View Details</a>
+                </div>
+            </div>
+
+            <!-- Pagination (Placeholder) -->
+            <div class="pagination">
+                <a href="#" class="page-link">&laquo; Previous</a>
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link">Next &raquo;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Applicant Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="internship_browse.js"></script>
+</body>
+</html

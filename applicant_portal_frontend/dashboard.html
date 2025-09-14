@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Dashboard - Internship Portal</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Internship Matching Portal</h1>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                    <li><a href="profilemanagement.html">Profile</a></li>
+                    <li><a href="internship_browse.html">Browse Internships</a></li>
+                    <li><a href="details.html">My Applications</a></li>
+                    <li><a href="login.html" id="logoutBtn">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container dashboard-grid">
+        <section class="welcome-section panel">
+            <h2 id="welcomeMessage">Welcome, P Ravi Sankar</h2>
+            <p>Here's a quick overview of your activities and opportunities.</p>
+        </section>
+
+        <section class="profile-completion-section panel">
+            <h3>Profile Completion</h3>
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 60%;"></div>
+                <span class="progress-text">60% Complete</span>
+            </div>
+            <p>Complete your profile to get better matches!</p>
+            <a href="profilemanagement.html" class="btn secondary-btn">Edit Profile</a>
+        </section>
+
+        <section class="matched-internships-section panel">
+            <h3>Matched Internships</h3>
+            <div class="internship-list">
+                <!-- Example Matched Internship Card 1 -->
+                <div class="internship-card">
+                    <h4>Software Development Intern</h4>
+                    <p><strong>Company:</strong> Tech Solutions Inc.</p>
+                    <p><strong>Location:</strong> Bangalore</p>
+                    <p><strong>Stipend:</strong> ₹25,000/month</p>
+                    <p class="match-score">Match Score: 92%</p>
+                    <a href="details.html?id=1" class="btn small-btn">View Details</a>
+                </div>
+                <!-- Example Matched Internship Card 2 -->
+                <div class="internship-card">
+                    <h4>Marketing Intern</h4>
+                    <p><strong>Company:</strong> Global Brands</p>
+                    <p><strong>Location:</strong> Mumbai</p>
+                    <p><strong>Stipend:</strong> ₹18,000/month</p>
+                    <p class="match-score">Match Score: 85%</p>
+                    <a href="details.html?id=2" class="btn small-btn">View Details</a>
+                </div>
+            </div>
+            <a href="internship_browse.html?filter=matched" class="btn primary-btn view-all-btn">View All Matched Internships</a>
+        </section>
+
+        <section class="recent-applications-section panel">
+            <h3>Recent Applications</h3>
+            <div class="application-list">
+                <!-- Example Application Status Card 1 -->
+                <div class="application-card">
+                    <h4>Data Analyst Intern</h4>
+                    <p><strong>Company:</strong> Data Insights Co.</p>
+                    <p><strong>Status:</strong> <span class="status-pending">Under Review</span></p>
+                    <p>Applied: 2023-10-20</p>
+                    <a href="internship_status.html" class="btn small-btn">Track Application</a>
+                </div>
+                <!-- Example Application Status Card 2 -->
+                <div class="application-card">
+                    <h4>UI/UX Designer Intern</h4>
+                    <p><strong>Company:</strong> Creative Studios</p>
+                    <p><strong>Status:</strong> <span class="status-interview">Interview Scheduled</span></p>
+                    <p>Applied: 2023-10-15</p>
+                    <a href="internship_status.html" class="btn small-btn">Track Application</a>
+                </div>
+            </div>
+            <a href="internship_status.html" class="btn primary-btn view-all-btn">View All Applications</a>
+        </section>
+    </main>
+    <script src="dashboard.js"></script>
+   
+</body>
+</html>

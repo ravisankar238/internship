@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Profile - Internship Portal</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Internship Matching Portal</h1>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profilemanagement.html" class="active">Profile</a></li>
+                    <li><a href="internship_browse.html">Browse Internships</a></li>
+                    <li><a href="details.html">My Applications</a></li>
+                    <li><a href="login.html">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Manage Your Profile</h2>
+
+        <div class="profile-accordion">
+
+            <!-- Personal Details Section -->
+            <div class="accordion-item">
+                <button class="accordion-header" id="personalDetailsHeader">Personal Details</button>
+                <div class="accordion-content">
+                    <form id="personalDetailsForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name:</label>
+                            <input type="text" id="fullName" name="fullName" value="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" value="john.doe@example.com" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" value="+1234567890">
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location:</label>
+                            <input type="text" id="location" name="location" value="New York, USA">
+                        </div>
+                        <div class="form-group">
+                            <label for="education">Highest Education:</label>
+                            <input type="text" id="education" name="education" value="Master's in Computer Science">
+                        </div>
+                        <div class="form-group">
+                            <label for="socialCategory">Social Category:</label>
+                            <select id="socialCategory" name="socialCategory">
+                                <option value="">Select Category</option>
+                                <option value="general" selected>General</option>
+                                <option value="sc">SC</option>
+                                <option value="st">ST</option>
+                                <option value="obc">OBC</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Personal Details</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Skills & Qualifications Section -->
+            <div class="accordion-item">
+                <button class="accordion-header" id="skillsHeader">Skills & Qualifications</button>
+                <div class="accordion-content">
+                    <form id="skillsForm">
+                        <div class="form-group">
+                            <label for="technicalSkills">Technical Skills (comma-separated):</label>
+                            <input type="text" id="technicalSkills" name="technicalSkills" value="Python, JavaScript, React, SQL, AWS">
+                            <small>e.g., Python, JavaScript, SQL</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="softSkills">Soft Skills (comma-separated):</label>
+                            <input type="text" id="softSkills" name="softSkills" value="Communication, Teamwork, Problem Solving">
+                            <small>e.g., Communication, Leadership</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="certifications">Certifications (comma-separated):</label>
+                            <input type="text" id="certifications" name="certifications" value="AWS Certified Developer, Project Management Professional">
+                            <small>e.g., PMP, Google Analytics Certified</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Skills</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Preferences Section -->
+            <div class="accordion-item">
+                <button class="accordion-header" id="preferencesHeader">Preferences</button>
+                <div class="accordion-content">
+                    <form id="preferencesForm">
+                        <div class="form-group">
+                            <label for="prefSector">Preferred Sector(s):</label>
+                            <select id="prefSector" name="prefSector" multiple>
+                                <option value="it" selected>Information Technology</option>
+                                <option value="finance">Finance</option>
+                                <option value="marketing" selected>Marketing</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="education">Education</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <small>Hold Ctrl/Cmd to select multiple</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="prefLocation">Preferred Location(s):</label>
+                            <select id="prefLocation" name="prefLocation" multiple>
+                                <option value="remote" selected>Remote</option>
+                                <option value="new_york">New York, USA</option>
+                                <option value="london">London, UK</option>
+                                <option value="bangalore">Bangalore, India</option>
+                                <option value="mumbai">Mumbai, India</option>
+                                <option value="delhi">Delhi, India</option>
+                                <option value="chennai">Chennai, India</option>
+                            </select>
+                            <small>Hold Ctrl/Cmd to select multiple</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="internshipDuration">Desired Internship Duration:</label>
+                            <select id="internshipDuration" name="internshipDuration">
+                                <option value="">Select Duration</option>
+                                <option value="1-3_months" selected>1-3 Months</option>
+                                <option value="3-6_months">3-6 Months</option>
+                                <option value="6-12_months">6-12 Months</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="stipendExpectation">Stipend Expectation (per month in USD):</label>
+                            <input type="number" id="stipendExpectation" name="stipendExpectation" value="1000" min="0">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Preferences</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Resume/CV Upload Section -->
+            <div class="accordion-item">
+                <button class="accordion-header" id="resumeUploadHeader">Resume/CV Upload</button>
+                <div class="accordion-content">
+                    <form id="resumeUploadForm">
+                        <div class="form-group">
+                            <label for="resumeFile">Upload Your Resume (PDF, DOCX):</label>
+                            <input type="file" id="resumeFile" name="resumeFile" accept=".pdf,.doc,.docx">
+                        </div>
+                        <p>Currently uploaded: <span id="currentResumeFileName">No file uploaded</span></p>
+                        <button type="submit" class="btn btn-primary">Upload Resume</button>
+                        <button type="button" class="btn btn-secondary" id="removeResumeBtn">Remove Current</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Past Internship Participation Section -->
+            <div class="accordion-item">
+                <button class="accordion-header" id="pastInternshipsHeader">Past Internship Participation</button>
+                <div class="accordion-content">
+                    <div id="pastInternshipList">
+                        <!-- Existing internships will be listed here -->
+                        <div class="internship-entry">
+                            <h4>Software Development Intern at Tech Solutions</h4>
+                            <p><strong>Duration:</strong> Jan 2022 - Apr 2022</p>
+                            <p><strong>Description:</strong> Developed a new feature for their CRM system using React and Node.js.</p>
+                            <button type="button" class="btn btn-sm btn-secondary edit-internship">Edit</button>
+                            <button type="button" class="btn btn-sm btn-danger delete-internship">Delete</button>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-success" id="addInternshipBtn">Add New Internship</button>
+
+                    <form id="addEditInternshipForm" style="display:none; margin-top: 20px;">
+                        <h4>Add/Edit Internship</h4>
+                        <div class="form-group">
+                            <label for="internCompany">Company Name:</label>
+                            <input type="text" id="internCompany" name="internCompany" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="internRole">Role:</label>
+                            <input type="text" id="internRole" name="internRole" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="internDuration">Duration (e.g., Jan 2022 - Apr 2022):</label>
+                            <input type="text" id="internDuration" name="internDuration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="internDescription">Description:</label>
+                            <textarea id="internDescription" name="internDescription" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Internship</button>
+                        <button type="button" class="btn btn-secondary" id="cancelInternshipEdit">Cancel</button>
+                    </form>
+                </div>
+            </div>
+
+        </div> <!-- /profile-accordion -->
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Internship Matching Portal</p>
+        </div>
+    </footer>
+
+ <!-- Main JS for general interactivity -->
+    <script src="profilemanagement.js"></script> 
+                                                 
+</body>
+</html>
